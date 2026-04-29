@@ -1,0 +1,104 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #2a262a; /* Fundo escuro levemente quente */
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 50px;
+}
+
+.main-title {
+    font-size: 3rem;
+    color: #e8ed9a; /* Amarelo pastel do topo */
+    margin-bottom: 30px;
+    font-family: serif;
+    font-style: italic;
+}
+
+.container {
+    display: flex;
+    background-color: #383438;
+    width: 900px;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+/* Lado Esquerdo */
+.info-side {
+    flex: 1;
+    padding: 60px;
+    background-color: #3d393d;
+}
+
+.brand { color: #888; font-size: 0.8rem; letter-spacing: 2px; margin-bottom: 20px; }
+
+h2 { font-size: 2.5rem; line-height: 1.1; margin-bottom: 15px; }
+h2 span { color: #b194b1; }
+
+.description { color: #aaa; margin-bottom: 30px; }
+
+.benefits { list-style: none; color: #ccc; line-height: 2; margin-bottom: 40px; }
+
+.counter { display: flex; align-items: center; gap: 15px; }
+.counter .number { font-size: 2.5rem; font-weight: bold; color: #69b3a2; }
+.counter .text { font-size: 0.8rem; color: #777; }
+
+/* Lado Direito */
+.form-side {
+    flex: 1;
+    padding: 60px;
+    background-color: #332f33;
+}
+
+h3 { letter-spacing: 1px; margin-bottom: 5px; }
+.subtitle { color: #666; font-size: 0.8rem; margin-bottom: 30px; }
+
+.input-group { margin-bottom: 20px; }
+.input-group label { display: block; font-size: 0.7rem; color: #888; margin-bottom: 8px; font-weight: bold; }
+
+input, textarea {
+    width: 100%;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #444;
+    color: white;
+    padding: 8px 0;
+    outline: none;
+}
+
+textarea { height: 60px; resize: none; }
+
+button {
+    width: 100%;
+    padding: 15px;
+    background-color: #8a4b8a; /* Roxo vibrante */
+    color: white;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: background 0.3s;
+}
+
+button:hover { background-color: #a35aa3; }
+
+/* Mensagem de Sucesso */
+.hidden { display: none; }
+#successMessage {
+    margin-top: 20px;
+    color: #69b3a2;
+    text-align: center;
+    font-size: 0.9rem;
+    animation: fadeIn 0.5s;
+}
+
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
